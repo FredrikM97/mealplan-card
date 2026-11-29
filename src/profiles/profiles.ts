@@ -220,6 +220,13 @@ const baseProfiles: DeviceProfile[] = [
       createDayTransformer(STANDARD_DAY_MAP),
     ],
   },
+  {
+    manufacturer: 'Pretty Paws',
+    models: ['PP005'],
+    encodingType: EncodingType.BASE64,
+    encodingTemplate: TEMPLATE_FULL,
+    fields: FIELDS_FULL,
+  },
 ];
 
 /**

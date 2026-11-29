@@ -202,5 +202,15 @@
       { "enabled": 1, "hour": 15, "minute": 0, "portion": 2, "days": 127 },
       { "enabled": 1, "hour": 20, "minute": 0, "portion": 1, "days": 14 }
     ]
+  },
+  {
+    "manufacturer": "Pretty Paws",
+    "encoded": "fwgAAgF/CAQCAX8ICAIBfwgMAgE=",
+    "decoded": [
+      { "days": 127, "hour": 8, "minute": 0, "portion": 2, "enabled": 1 },
+      { "days": 127, "hour": 8, "minute": 4, "portion": 2, "enabled": 1 },
+      { "days": 127, "hour": 8, "minute": 8, "portion": 2, "enabled": 1 },
+      { "days": 127, "hour": 8, "minute": 12, "portion": 2, "enabled": 1 }
+    ]
   }
 ]
