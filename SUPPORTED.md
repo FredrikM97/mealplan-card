@@ -33,3 +33,5 @@
   - Models: PF22
 - **Tesla Smart**
   - Models: TSL-PC-059DW
+- **Pretty Paws**
+  - Models: PP005
