@@ -5,7 +5,7 @@ on:
     branches:
       - main
   schedule:
-    - cron: '0 0 * * *'
+    - cron: "0 0 * * *"
   workflow_dispatch:
 
 permissions: {}
@@ -13,13 +13,13 @@ permissions: {}
 jobs:
   hacs:
     if: github.repository_owner == 'FredrikM97'
-    name: 'HACS Validation'
-    runs-on: 'ubuntu-latest'
+    name: "HACS Validation"
+    runs-on: "ubuntu-latest"
     steps:
-      - name: 'Checkout the repository'
+      - name: "Checkout the repository"
         uses: actions/checkout@9c091bb21b7c1c1d1991bb908d89e4e9dddfe3e0
 
-      - name: 'Run HACS validation'
+      - name: "Run HACS validation"
         uses: hacs/action@d556e736723344f83838d08488c983a15381059a
         with:
-          category: 'plugin'
+          category: "plugin"
