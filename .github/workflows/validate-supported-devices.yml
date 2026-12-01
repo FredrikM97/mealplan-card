@@ -2,12 +2,12 @@ name: Validate Supported devices
 on:
   push:
     paths:
-      - 'src/profiles/profiles.ts'
-      - 'scripts/generate-manufacturer-list.mjs'
+      - "src/profiles/profiles.ts"
+      - "scripts/generate-manufacturer-list.mjs"
   pull_request:
     paths:
-      - 'src/profiles/profiles.ts'
-      - 'scripts/generate-manufacturer-list.mjs'
+      - "src/profiles/profiles.ts"
+      - "scripts/generate-manufacturer-list.mjs"
   workflow_dispatch:
 
 jobs:

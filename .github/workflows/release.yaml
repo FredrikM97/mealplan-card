@@ -14,7 +14,7 @@ on:
   workflow_dispatch:
     inputs:
       action:
-        description: 'What to do'
+        description: "What to do"
         required: true
         type: choice
         default: update_draft
@@ -22,7 +22,7 @@ on:
           - update_draft
           - publish
       bump:
-        description: 'Version bump to release (only used for publish)'
+        description: "Version bump to release (only used for publish)"
         required: true
         type: choice
         default: patch

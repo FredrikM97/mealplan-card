@@ -11,7 +11,7 @@ updates:
     groups:
       packages:
         patterns:
-          - '*'
+          - "*"
 
   - package-ecosystem: github-actions
     directory: /
@@ -23,7 +23,7 @@ updates:
     groups:
       actions:
         patterns:
-          - '*'
+          - "*"
   - package-ecosystem: docker
     directory: /.devcontainer
     schedule:
@@ -34,4 +34,4 @@ updates:
     groups:
       actions:
         patterns:
-          - '*'
+          - "*"
